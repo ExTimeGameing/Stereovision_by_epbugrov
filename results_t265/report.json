@@ -1,0 +1,363 @@
+{
+  "mode": "t265",
+  "num_disparities": 128,
+  "results": {
+    "BM (block=9)": {
+      "performance": {
+        "mean_ms": 21.0,
+        "std_ms": 10.68,
+        "fps": 47.6
+      },
+      "density_pct": 4.09,
+      "lr_consistency_pct": 56.91,
+      "smoothness": 22.9949,
+      "stages": {
+        "rectification": {
+          "mean_ms": 1.7057853125002964,
+          "std_ms": 4.151648720339714,
+          "min_ms": 1.2025999994875747,
+          "max_ms": 106.20599999992919,
+          "count": 640
+        },
+        "grayscale": {
+          "mean_ms": 0.0011628125065499262,
+          "std_ms": 0.0005334073033260721,
+          "min_ms": 0.0006999998731771484,
+          "max_ms": 0.008200000593205914,
+          "count": 640
+        },
+        "matching": {
+          "mean_ms": 14.22294109375457,
+          "std_ms": 6.637858359006333,
+          "min_ms": 12.221699999827251,
+          "max_ms": 161.55149999985952,
+          "count": 640
+        },
+        "normalization": {
+          "mean_ms": 1.6682210937524644,
+          "std_ms": 0.24349992447596958,
+          "min_ms": 1.442100000076607,
+          "max_ms": 6.190899999637622,
+          "count": 640
+        },
+        "postprocessing": {
+          "mean_ms": 3.201359218754618,
+          "std_ms": 0.22962090140567307,
+          "min_ms": 2.9617999998663436,
+          "max_ms": 6.8932000003769645,
+          "count": 640
+        }
+      },
+      "temporal": {
+        "mean_std_px": 0.3478,
+        "stable_pixels_pct": 90.96
+      }
+    },
+    "BM (block=15)": {
+      "performance": {
+        "mean_ms": 18.0,
+        "std_ms": 5.98,
+        "fps": 55.6
+      },
+      "density_pct": 5.02,
+      "lr_consistency_pct": 57.45,
+      "smoothness": 17.7093,
+      "stages": {
+        "rectification": {
+          "mean_ms": 1.7057853125002964,
+          "std_ms": 4.151648720339714,
+          "min_ms": 1.2025999994875747,
+          "max_ms": 106.20599999992919,
+          "count": 640
+        },
+        "grayscale": {
+          "mean_ms": 0.002030781246276092,
+          "std_ms": 0.0006879584950616354,
+          "min_ms": 0.0011999995876976755,
+          "max_ms": 0.012299999980314169,
+          "count": 640
+        },
+        "matching": {
+          "mean_ms": 11.226408125009613,
+          "std_ms": 3.614655265988451,
+          "min_ms": 9.858400000211986,
+          "max_ms": 84.13980000023003,
+          "count": 640
+        },
+        "normalization": {
+          "mean_ms": 1.6862246874964626,
+          "std_ms": 0.21852052781310896,
+          "min_ms": 1.4542999997502193,
+          "max_ms": 4.867600000125094,
+          "count": 640
+        },
+        "postprocessing": {
+          "mean_ms": 3.179762031238198,
+          "std_ms": 0.2034110861125773,
+          "min_ms": 2.929000000222004,
+          "max_ms": 5.7021000002350775,
+          "count": 640
+        }
+      },
+      "temporal": {
+        "mean_std_px": 0.1929,
+        "stable_pixels_pct": 99.44
+      }
+    },
+    "SGBM-8dir (block=5)": {
+      "performance": {
+        "mean_ms": 146.68,
+        "std_ms": 23.91,
+        "fps": 6.8
+      },
+      "density_pct": 35.58,
+      "lr_consistency_pct": 53.72,
+      "smoothness": 17.321,
+      "stages": {
+        "rectification": {
+          "mean_ms": 1.7057853125002964,
+          "std_ms": 4.151648720339714,
+          "min_ms": 1.2025999994875747,
+          "max_ms": 106.20599999992919,
+          "count": 640
+        },
+        "grayscale": {
+          "mean_ms": 0.0020934375022818585,
+          "std_ms": 0.0004312272404138574,
+          "min_ms": 0.001100000190490391,
+          "max_ms": 0.004100000296602957,
+          "count": 640
+        },
+        "matching": {
+          "mean_ms": 139.26703546875174,
+          "std_ms": 23.12564586777018,
+          "min_ms": 129.38930000018445,
+          "max_ms": 637.1191999996881,
+          "count": 640
+        },
+        "normalization": {
+          "mean_ms": 2.2747843749989727,
+          "std_ms": 0.3864155502819815,
+          "min_ms": 1.9778999999289226,
+          "max_ms": 8.440600000085396,
+          "count": 640
+        },
+        "postprocessing": {
+          "mean_ms": 3.252847500005629,
+          "std_ms": 0.2791088778832909,
+          "min_ms": 2.927699999872857,
+          "max_ms": 4.8812999998517625,
+          "count": 640
+        }
+      },
+      "temporal": {
+        "mean_std_px": 0.8044,
+        "stable_pixels_pct": 79.76
+      }
+    },
+    "SGBM-8dir (block=3)": {
+      "performance": {
+        "mean_ms": 146.89,
+        "std_ms": 11.5,
+        "fps": 6.8
+      },
+      "density_pct": 35.38,
+      "lr_consistency_pct": 53.23,
+      "smoothness": 17.6171,
+      "stages": {
+        "rectification": {
+          "mean_ms": 1.7057853125002964,
+          "std_ms": 4.151648720339714,
+          "min_ms": 1.2025999994875747,
+          "max_ms": 106.20599999992919,
+          "count": 640
+        },
+        "grayscale": {
+          "mean_ms": 0.001943906253387695,
+          "std_ms": 0.0014776334037298123,
+          "min_ms": 0.0012000000424450263,
+          "max_ms": 0.03510000078676967,
+          "count": 640
+        },
+        "matching": {
+          "mean_ms": 139.41803218749698,
+          "std_ms": 9.981675537370121,
+          "min_ms": 131.35590000001685,
+          "max_ms": 283.97300000006,
+          "count": 640
+        },
+        "normalization": {
+          "mean_ms": 2.33811718752861,
+          "std_ms": 0.2951549153711932,
+          "min_ms": 2.0477999996728613,
+          "max_ms": 6.591599999865139,
+          "count": 640
+        },
+        "postprocessing": {
+          "mean_ms": 3.249360000013013,
+          "std_ms": 0.32955595775347996,
+          "min_ms": 2.9272000001583365,
+          "max_ms": 7.602700000006735,
+          "count": 640
+        }
+      },
+      "temporal": {
+        "mean_std_px": 0.9245,
+        "stable_pixels_pct": 76.34
+      }
+    },
+    "SGBM-HH (block=5)": {
+      "performance": {
+        "mean_ms": 262.28,
+        "std_ms": 27.8,
+        "fps": 3.8
+      },
+      "density_pct": 28.26,
+      "lr_consistency_pct": 60.48,
+      "smoothness": 13.2589,
+      "stages": {
+        "rectification": {
+          "mean_ms": 1.7057853125002964,
+          "std_ms": 4.151648720339714,
+          "min_ms": 1.2025999994875747,
+          "max_ms": 106.20599999992919,
+          "count": 640
+        },
+        "grayscale": {
+          "mean_ms": 0.0019026562611657027,
+          "std_ms": 0.000644017528778879,
+          "min_ms": 0.0012000000424450263,
+          "max_ms": 0.01340000017080456,
+          "count": 640
+        },
+        "matching": {
+          "mean_ms": 254.72843593749485,
+          "std_ms": 26.87550425462551,
+          "min_ms": 236.32280000038008,
+          "max_ms": 696.9242000000122,
+          "count": 640
+        },
+        "normalization": {
+          "mean_ms": 2.257424374993633,
+          "std_ms": 0.30454205060716166,
+          "min_ms": 1.8614000000525266,
+          "max_ms": 4.904599999917991,
+          "count": 640
+        },
+        "postprocessing": {
+          "mean_ms": 3.3373040624802286,
+          "std_ms": 0.34104128678561096,
+          "min_ms": 2.930999999989581,
+          "max_ms": 6.467600000178209,
+          "count": 640
+        }
+      },
+      "temporal": {
+        "mean_std_px": 0.6086,
+        "stable_pixels_pct": 87.14
+      }
+    },
+    "SGBM-8dir + bilateral": {
+      "performance": {
+        "mean_ms": 154.36,
+        "std_ms": 51.97,
+        "fps": 6.5
+      },
+      "density_pct": 55.69,
+      "lr_consistency_pct": 38.84,
+      "smoothness": 16.251,
+      "stages": {
+        "rectification": {
+          "mean_ms": 1.7057853125002964,
+          "std_ms": 4.151648720339714,
+          "min_ms": 1.2025999994875747,
+          "max_ms": 106.20599999992919,
+          "count": 640
+        },
+        "grayscale": {
+          "mean_ms": 0.0019590625072396506,
+          "std_ms": 0.0009479809350295121,
+          "min_ms": 0.001100000190490391,
+          "max_ms": 0.01829999973779195,
+          "count": 640
+        },
+        "matching": {
+          "mean_ms": 139.9463160937387,
+          "std_ms": 51.245772595156836,
+          "min_ms": 129.46000000010827,
+          "max_ms": 1420.462199999747,
+          "count": 640
+        },
+        "normalization": {
+          "mean_ms": 2.2849682812555727,
+          "std_ms": 0.23388044664278568,
+          "min_ms": 1.9418000001678593,
+          "max_ms": 4.132099999878847,
+          "count": 640
+        },
+        "postprocessing": {
+          "mean_ms": 10.240782812520877,
+          "std_ms": 1.4659656660918445,
+          "min_ms": 9.167799999886483,
+          "max_ms": 35.18260000009832,
+          "count": 640
+        }
+      },
+      "temporal": {
+        "mean_std_px": 3.7472,
+        "stable_pixels_pct": 32.2
+      }
+    },
+    "SGBM-8dir (no postproc)": {
+      "performance": {
+        "mean_ms": 142.31,
+        "std_ms": 12.35,
+        "fps": 7.0
+      },
+      "density_pct": 35.17,
+      "lr_consistency_pct": 53.9,
+      "smoothness": 23.6388,
+      "stages": {
+        "rectification": {
+          "mean_ms": 1.7057853125002964,
+          "std_ms": 4.151648720339714,
+          "min_ms": 1.2025999994875747,
+          "max_ms": 106.20599999992919,
+          "count": 640
+        },
+        "grayscale": {
+          "mean_ms": 0.0019029687649663174,
+          "std_ms": 0.0005829938245393069,
+          "min_ms": 0.0012000000424450263,
+          "max_ms": 0.011199999789823778,
+          "count": 640
+        },
+        "matching": {
+          "mean_ms": 138.15733296875337,
+          "std_ms": 11.409145191659775,
+          "min_ms": 130.0453000003472,
+          "max_ms": 353.68679999965025,
+          "count": 640
+        },
+        "normalization": {
+          "mean_ms": 2.26280687498317,
+          "std_ms": 0.21183868617490015,
+          "min_ms": 1.96700000014971,
+          "max_ms": 4.016200000023673,
+          "count": 640
+        },
+        "postprocessing": {
+          "mean_ms": 0.001455937504601934,
+          "std_ms": 0.0014378355243914094,
+          "min_ms": 0.0006999998731771484,
+          "max_ms": 0.0297000001410197,
+          "count": 640
+        }
+      },
+      "temporal": {
+        "mean_std_px": 0.6634,
+        "stable_pixels_pct": 83.7
+      }
+    }
+  }
+}

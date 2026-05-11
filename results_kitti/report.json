@@ -1,0 +1,321 @@
+{
+  "mode": "kitti",
+  "num_disparities": 128,
+  "results": {
+    "BM (block=9)": {
+      "performance": {
+        "mean_ms": 15.82,
+        "std_ms": 0.62,
+        "fps": 63.2
+      },
+      "density_pct": 41.45,
+      "lr_consistency_pct": 77.57,
+      "smoothness": 14.438,
+      "stages": {
+        "grayscale": {
+          "mean_ms": 0.11999999998124622,
+          "std_ms": 0.02863763257405061,
+          "min_ms": 0.07909999999355932,
+          "max_ms": 0.21319999996194383,
+          "count": 20
+        },
+        "matching": {
+          "mean_ms": 11.678550000044652,
+          "std_ms": 0.5931706622037755,
+          "min_ms": 9.858800000074552,
+          "max_ms": 12.83940000007533,
+          "count": 20
+        },
+        "normalization": {
+          "mean_ms": 1.5877899999622969,
+          "std_ms": 0.1727799696373785,
+          "min_ms": 1.4045999998870684,
+          "max_ms": 2.1925999999439227,
+          "count": 20
+        },
+        "postprocessing": {
+          "mean_ms": 2.1791100000314145,
+          "std_ms": 0.08493175437465325,
+          "min_ms": 2.0790999999462656,
+          "max_ms": 2.3776999998972315,
+          "count": 20
+        }
+      },
+      "accuracy": {
+        "MAE": 1.0076,
+        "RMSE": 2.989,
+        "PC(3px)": 96.72
+      }
+    },
+    "BM (block=15)": {
+      "performance": {
+        "mean_ms": 16.44,
+        "std_ms": 1.73,
+        "fps": 60.8
+      },
+      "density_pct": 45.05,
+      "lr_consistency_pct": 82.58,
+      "smoothness": 10.3139,
+      "stages": {
+        "grayscale": {
+          "mean_ms": 0.2637800000002244,
+          "std_ms": 0.08053467328162975,
+          "min_ms": 0.18140000020139269,
+          "max_ms": 0.55859999997665,
+          "count": 20
+        },
+        "matching": {
+          "mean_ms": 12.415179999993597,
+          "std_ms": 1.7043599178667324,
+          "min_ms": 10.778300000083618,
+          "max_ms": 16.043800000034025,
+          "count": 20
+        },
+        "normalization": {
+          "mean_ms": 1.3615000000072541,
+          "std_ms": 0.08890924023859648,
+          "min_ms": 1.2369000000944652,
+          "max_ms": 1.5217000000120606,
+          "count": 20
+        },
+        "postprocessing": {
+          "mean_ms": 2.1742300000255455,
+          "std_ms": 0.09716454653907065,
+          "min_ms": 2.064400000108435,
+          "max_ms": 2.45760000007067,
+          "count": 20
+        }
+      },
+      "accuracy": {
+        "MAE": 1.1444,
+        "RMSE": 3.2442,
+        "PC(3px)": 95.92
+      }
+    },
+    "SGBM-8dir (block=5)": {
+      "performance": {
+        "mean_ms": 106.75,
+        "std_ms": 2.64,
+        "fps": 9.4
+      },
+      "density_pct": 79.28,
+      "lr_consistency_pct": 83.92,
+      "smoothness": 6.3994,
+      "stages": {
+        "grayscale": {
+          "mean_ms": 0.25444999999990614,
+          "std_ms": 0.03550223228412992,
+          "min_ms": 0.1799000001483364,
+          "max_ms": 0.31519999993179226,
+          "count": 20
+        },
+        "matching": {
+          "mean_ms": 102.72686499999963,
+          "std_ms": 2.64602016642192,
+          "min_ms": 99.06010000008791,
+          "max_ms": 109.05299999990348,
+          "count": 20
+        },
+        "normalization": {
+          "mean_ms": 1.3263150000170754,
+          "std_ms": 0.25916591649071236,
+          "min_ms": 1.106599999957325,
+          "max_ms": 2.2000999999818305,
+          "count": 20
+        },
+        "postprocessing": {
+          "mean_ms": 2.158214999997199,
+          "std_ms": 0.18233079081383805,
+          "min_ms": 1.9877999998243467,
+          "max_ms": 2.872600000046077,
+          "count": 20
+        }
+      },
+      "accuracy": {
+        "MAE": 1.799,
+        "RMSE": 4.5693,
+        "PC(3px)": 89.53
+      }
+    },
+    "SGBM-8dir (block=3)": {
+      "performance": {
+        "mean_ms": 106.75,
+        "std_ms": 2.14,
+        "fps": 9.4
+      },
+      "density_pct": 79.52,
+      "lr_consistency_pct": 83.09,
+      "smoothness": 6.5527,
+      "stages": {
+        "grayscale": {
+          "mean_ms": 0.3314349999982369,
+          "std_ms": 0.07387436142099903,
+          "min_ms": 0.22919999992154771,
+          "max_ms": 0.5826999999953841,
+          "count": 20
+        },
+        "matching": {
+          "mean_ms": 102.68852500001913,
+          "std_ms": 2.059552463036074,
+          "min_ms": 99.73449999984041,
+          "max_ms": 109.25710000014988,
+          "count": 20
+        },
+        "normalization": {
+          "mean_ms": 1.2489299999856485,
+          "std_ms": 0.08653850644231048,
+          "min_ms": 1.0914000001776003,
+          "max_ms": 1.533099999960541,
+          "count": 20
+        },
+        "postprocessing": {
+          "mean_ms": 2.1602749999942716,
+          "std_ms": 0.12150993325501916,
+          "min_ms": 2.035999999861815,
+          "max_ms": 2.4690000000191503,
+          "count": 20
+        }
+      },
+      "accuracy": {
+        "MAE": 1.8346,
+        "RMSE": 4.6006,
+        "PC(3px)": 89.09
+      }
+    },
+    "SGBM-HH (block=5)": {
+      "performance": {
+        "mean_ms": 199.42,
+        "std_ms": 4.92,
+        "fps": 5.0
+      },
+      "density_pct": 76.5,
+      "lr_consistency_pct": 85.09,
+      "smoothness": 6.6521,
+      "stages": {
+        "grayscale": {
+          "mean_ms": 0.3333500000167078,
+          "std_ms": 0.060599203805656074,
+          "min_ms": 0.2360000000862783,
+          "max_ms": 0.4390999999941414,
+          "count": 20
+        },
+        "matching": {
+          "mean_ms": 195.19606000001204,
+          "std_ms": 4.786092121698394,
+          "min_ms": 188.94090000003416,
+          "max_ms": 204.53810000003614,
+          "count": 20
+        },
+        "normalization": {
+          "mean_ms": 1.3321450000148616,
+          "std_ms": 0.16692419978821696,
+          "min_ms": 1.1632000000645348,
+          "max_ms": 1.6931000000113272,
+          "count": 20
+        },
+        "postprocessing": {
+          "mean_ms": 2.223600000024817,
+          "std_ms": 0.19319879917178925,
+          "min_ms": 2.0544000001336826,
+          "max_ms": 2.6764000001548993,
+          "count": 20
+        }
+      },
+      "accuracy": {
+        "MAE": 1.3487,
+        "RMSE": 3.5683,
+        "PC(3px)": 92.81
+      }
+    },
+    "SGBM-8dir + bilateral": {
+      "performance": {
+        "mean_ms": 112.28,
+        "std_ms": 3.53,
+        "fps": 8.9
+      },
+      "density_pct": 87.35,
+      "lr_consistency_pct": 67.35,
+      "smoothness": 9.043,
+      "stages": {
+        "grayscale": {
+          "mean_ms": 0.30594000003247857,
+          "std_ms": 0.03579839943905685,
+          "min_ms": 0.2470000001721928,
+          "max_ms": 0.3800000001774606,
+          "count": 20
+        },
+        "matching": {
+          "mean_ms": 103.4442300000137,
+          "std_ms": 3.1286140163324156,
+          "min_ms": 99.2002999998931,
+          "max_ms": 114.06770000007782,
+          "count": 20
+        },
+        "normalization": {
+          "mean_ms": 1.2989649999894937,
+          "std_ms": 0.15338243794812714,
+          "min_ms": 1.159000000143351,
+          "max_ms": 1.7153999999663938,
+          "count": 20
+        },
+        "postprocessing": {
+          "mean_ms": 6.878245000029892,
+          "std_ms": 0.45512294987383106,
+          "min_ms": 6.338200000072902,
+          "max_ms": 8.279800000082105,
+          "count": 20
+        }
+      },
+      "accuracy": {
+        "MAE": 6.003,
+        "RMSE": 13.5183,
+        "PC(3px)": 72.29
+      }
+    },
+    "SGBM-8dir (no postproc)": {
+      "performance": {
+        "mean_ms": 104.37,
+        "std_ms": 2.24,
+        "fps": 9.6
+      },
+      "density_pct": 78.11,
+      "lr_consistency_pct": 84.76,
+      "smoothness": 9.2877,
+      "stages": {
+        "grayscale": {
+          "mean_ms": 0.3301850000525519,
+          "std_ms": 0.07289501542881084,
+          "min_ms": 0.2163000001473847,
+          "max_ms": 0.4926999999952386,
+          "count": 20
+        },
+        "matching": {
+          "mean_ms": 102.54485500000783,
+          "std_ms": 2.2361027439379284,
+          "min_ms": 99.86699999990378,
+          "max_ms": 107.96340000001692,
+          "count": 20
+        },
+        "normalization": {
+          "mean_ms": 1.2349599999879501,
+          "std_ms": 0.08628465336768332,
+          "min_ms": 1.06909999999516,
+          "max_ms": 1.4872000001560082,
+          "count": 20
+        },
+        "postprocessing": {
+          "mean_ms": 0.0011799999811046291,
+          "std_ms": 0.00015033297111777776,
+          "min_ms": 0.0009000000318337698,
+          "max_ms": 0.001500000053056283,
+          "count": 20
+        }
+      },
+      "accuracy": {
+        "MAE": 1.7212,
+        "RMSE": 4.4363,
+        "PC(3px)": 90.2
+      }
+    }
+  }
+}
